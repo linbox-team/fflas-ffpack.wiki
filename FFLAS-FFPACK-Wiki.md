@@ -18,14 +18,14 @@ Recently FFLAS started to also provide support for sparse matrix operations, mor
 
 FFPACK (Finite Field Linear Algebra Package) is inspired by the LAPACK library to provide functionnalities of higher level, using the kernel of a BLAS. For the computations that are identical to the numerical linear algebra lirbary, the naming convention is kept:
 
-`fgetrs`: solving a linear system using a LU decomposition;
-`ftrtri`: inverting a triangular matrix;
+- `fgetrs`: solving a linear system using a LU decomposition;
+- `ftrtri`: inverting a triangular matrix;
 ...
 However the library also provides many other routines, specific to exact linear algebra:
 
-`RowEchelonForm` : computing the row echelon form with or without the transformation matrix
-`CharPoly, MinPoly` : computing the characteristic and minimal polynomials
-`Det, Rank, NullSpaceBasis` : computing the determinant, the rank, a basis of the nullspace of a matrix.
+- `RowEchelonForm` : computing the row echelon form with or without the transformation matrix
+- `CharPoly, MinPoly` : computing the characteristic and minimal polynomials
+- `Det, Rank, NullSpaceBasis` : computing the determinant, the rank, a basis of the nullspace of a matrix.
 
 ### Paladin
 
