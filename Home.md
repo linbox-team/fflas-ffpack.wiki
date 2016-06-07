@@ -43,6 +43,7 @@ Our Jenkins continuous integration system, hosted by [Inria CI](http://ci.inria.
 - linux ubuntu 14.04 32 and 64 bit
 - fedora
 - OS X
+
 with the following compilers (when available)
 - gcc v 4.8, 5.3, 6.1
 - clang v3.4
