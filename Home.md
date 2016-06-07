@@ -36,3 +36,17 @@ Paladin is a C-macro based domain specific language meant to develop parallel co
 ## Related software
 
 ## Continuous integration
+
+[![Build Status](https://ci.inria.fr/linbox/buildStatus/icon?job=FFLAS-FFPACK)](https://ci.inria.fr/linbox/job/FFLAS-FFPACK)
+
+Our Jenkins continuous integration system, hosted by [Inria CI](http://ci.inria.fr) tests the library on the following systems:
+- linux ubuntu 14.04 32 and 64 bit
+- fedora
+- OS X
+with the following compilers (when available)
+- gcc v 4.8, 5.3, 6.1
+- clang v3.4
+- gcc frontend of clang (on OS-X)
+- icpc
+
+We also test manually on a ppc64le with gcc-5.3.
