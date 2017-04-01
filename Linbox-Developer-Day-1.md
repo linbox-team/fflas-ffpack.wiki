@@ -52,5 +52,5 @@ This framework is currently only implemented in fflas-ffpack for the moment. Fee
  * cpernet: fix [fflas-ffpack #84](https://github.com/linbox-team/fflas-ffpack/issues/84) test-suite for ftrmm -> [PR #86](https://github.com/linbox-team/fflas-ffpack/pull/86)
  * jgd: merged [PR #86](https://github.com/linbox-team/fflas-ffpack/pull/86): test suite for ftrmm merged
  * dlucas : first fix to [fflas-ffpack #80](https://github.com/linbox-team/fflas-ffpack/issues/80) about documentation improvement -> [PR #88](https://github.com/linbox-team/fflas-ffpack/pull/88)
- * romain+bruno: First pass at Givaro Modular generic implemetation  (issue [Givaro #10](https://github.com/linbox-team/fflas-ffpack/issues/10)) > branch GivaroHarmonizationModular
+ * romain+bruno: First pass at Givaro Modular generic implemetation  (issue [Givaro #10](https://github.com/linbox-team/givaro/issues/10)) > branch GivaroHarmonizationModular
  * cpernet: fix [fflas-ffpack #85](https://github.com/linbox-team/fflas-ffpack/issues/85) ftrmv -> [PR #89](https://github.com/linbox-team/fflas-ffpack/pull/89)
