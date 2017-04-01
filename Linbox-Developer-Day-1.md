@@ -29,8 +29,8 @@ This framework is currently only implemented in fflas-ffpack for the moment. Fee
 
 # Work in progress
 
- * giorgi: #67 Modular<Integer> fails in DEBUG mode 
- * giorgi: #29 ftrsm with Modular<Integer> (ftrsm_mp), consistently fails with small modulus (related to #27)
+ * giorgi: [fflas-ffpack #67](https://github.com/linbox-team/fflas-ffpack/issues/67) Modular<Integer> fails in DEBUG mode 
+ * giorgi: [fflas-ffpack #29](https://github.com/linbox-team/fflas-ffpack/issues/29) ftrsm with Modular<Integer> (ftrsm_mp), consistently fails with small modulus (related to #27)
  * lebreton + bruno: [givaro #10](https://github.com/linbox-team/givaro/issues/10]: Harmonization in Modular...<...> (maxCardinality bounds, Compute_t, ... )
  * cdelaplace: debug of the spasm version of Linbox (sorry I have a bug with my user colour)
 
