@@ -1,4 +1,4 @@
-LinBox developper meeting in Grignan
+20-22 June 2018.
 
 ## 1. Resources
 
