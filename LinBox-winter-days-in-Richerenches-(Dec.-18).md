@@ -38,7 +38,7 @@ http://www.locations-richerenches.com/
 
 ## Needs Review
 * LinBox PR [134](https://github.com/linbox-team/linbox/pull/134): Blas SubMatrix new design [RV=AB,PG,CP]
-* Replace `F.init(a,b);` by `F.init(a); F.assign(a, b);` [PR 189](https://github.com/linbox-team/fflas-ffpack/pull/189) [AU=NB,RV=AB,CP]
+
 * Clean up Smith Valence code, add paladin parallelization, issue [150](https://github.com/linbox-team/linbox/issues/150). Done, see [PR 157](https://github.com/linbox-team/linbox/pull/157) [AU=JGD,RV=?]
 
 ## Done
@@ -53,3 +53,4 @@ http://www.locations-richerenches.com/
 * [AU=DL, RV=AB] Linbox PR [155](https://github.com/linbox-team/linbox/pull/155): Clean functions isOdd, isEven, isNegative, isPositive
 * [AU=DL, RV=AB,CP] FFLAS-FFPACK PR [191](https://github.com/linbox-team/fflas-ffpack/pull/191): display L and U as separate matrices in PLUQ example output
 * [AU=NB,RV=CP]Populate FFLAS-FFPACK with examples, issue [PR 193](https://github.com/linbox-team/fflas-ffpack/pull/193) review in progress
+* Replace `F.init(a,b);` by `F.init(a); F.assign(a, b);` [PR 189](https://github.com/linbox-team/fflas-ffpack/pull/189) [AU=NB,RV=AB,CP]
