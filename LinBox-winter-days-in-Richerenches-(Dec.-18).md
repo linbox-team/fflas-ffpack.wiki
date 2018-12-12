@@ -32,13 +32,12 @@ http://www.locations-richerenches.com/
 * [BG,RL] LinBox issue[131](https://github.com/linbox-team/linbox/issues/131): improve FFT performance
 * [CP] fix and restart Inria CI and update gcc versions to 4.9, 6, 7, 8 
 * [PG, JGD] Solve error, Lifting, Linbox issue [105](https://github.com/linbox-team/linbox/issues/105)
-* [AB] CRA MPI clean up
 * [AB] Hadamard as a solution
 * [DL] Autodetection of ReadMatrix input file format issue [194](https://github.com/linbox-team/fflas-ffpack/issues/194)
 
 ## Needs Review
 * LinBox PR [134](https://github.com/linbox-team/linbox/pull/134): Blas SubMatrix new design [RV=AB,PG,CP]
-
+* [AB] CRA MPI clean up [PR 147](https://github.com/linbox-team/linbox/pull/147)
 * Clean up Smith Valence code, add paladin parallelization, issue [150](https://github.com/linbox-team/linbox/issues/150). Done, see [PR 157](https://github.com/linbox-team/linbox/pull/157) [AU=JGD,RV=?]
 
 ## Done
