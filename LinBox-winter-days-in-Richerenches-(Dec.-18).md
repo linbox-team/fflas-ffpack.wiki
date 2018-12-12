@@ -46,7 +46,7 @@ http://www.locations-richerenches.com/
 * [AU=CP, RV=JG] LinBox PR [151](https://github.com/linbox-team/linbox/issues/151): change unsigned long to size_t:  LinBox issues [#144](https://github.com/linbox-team/linbox/issues/144) and [#138](https://github.com/linbox-team/linbox/issues/138) 
 * [AU=JGD,RV=CP] Givaro PR [82](https://github.com/linbox-team/givaro/pull/82): solves Givaro issue [81](https://github.com/linbox-team/givaro/issues/81) : throw zero division
 * [DL] merged Linbox PR [#146] (https://github.com/linbox-team/linbox/pull/146) : remove Sagemath bindings
-* [AU=AB, RV=DL] LinBox PR [83](https://github.com/linbox-team/givaro/pull/83) 
+* [AU=AB, RV=DL] LinBox PR [83](https://github.com/linbox-team/givaro/pull/83) : Hashing function for Integer
 * [AU=JGD,RV=JGD] LinBox PR [141](https://github.com/linbox-team/linbox/issues/141): Smith form bug correction
 * [AU=CP,RV=AB] FFLAS-FFPACK PR [192](https://github.com/linbox-team/fflas-ffpack/pull/192): no modbalanced in GF2 
 * [AU=DL, RV=AB] Linbox PR [155](https://github.com/linbox-team/linbox/pull/155): Clean functions isOdd, isEven, isNegative, isPositive
