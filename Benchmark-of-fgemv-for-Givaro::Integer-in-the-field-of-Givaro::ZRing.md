@@ -30,7 +30,7 @@
 | 0.461292 | 0.0173426  | 0 | 200         | 3 | 2000 | 2000 | 1 | 10 | -1244234020| 4 |
 
 
-$e^{i\pi} + 1 = 0$
+## Benchmarks of recursive thread splitting method for a use of different number of threads
 
 
 |Time |  Gflops | q(field characteristic ) | b(nbBits)| p(0 for sequential, 1 for <Recursive,Thread>, 2 for <Row,Thread>, 3 for <Row, Grain>)  | m(dimension m of the matrix) | k(dimension k of the matrix) | N(number of numa blocks per dimension) | i(number of repetitions) | s(seed) | number of threads to drive the partition |
@@ -47,7 +47,7 @@ $e^{i\pi} + 1 = 0$
 
 
 
-$e^{i\pi} + 1 = 0$
+## Benchmarks of row based thread splitting method for a use of different number of threads
 
 
 |Time |  Gflops | q(field characteristic ) | b(nbBits)| p(0 for sequential, 1 for <Recursive,Thread>, 2 for <Row,Thread>, 3 for <Row, Grain>)  | m(dimension m of the matrix) | k(dimension k of the matrix) | N(number of numa blocks per dimension) | i(number of repetitions) | s(seed) | number of threads to drive the partition |
@@ -64,8 +64,7 @@ $e^{i\pi} + 1 = 0$
 
 
 
-$e^{i\pi} + 1 = 0$
-
+## Benchmarks of grain size based thread splitting method for a use of different number of threads
 
 
 
