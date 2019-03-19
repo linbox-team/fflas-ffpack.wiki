@@ -1,3 +1,4 @@
+**Note**` p = (0 for sequential, 1 for <Recursive,Thread>, 2 for <Row,Thread>, 3 for <Row, Grain>)`
 ## OMP_NUM_THREADS=1
 Time: 3.26915 Gflops: 0.00978847 -q 0 -b 100 -p 0 -m 4000 -k 4000 -t 1 -N 1 -i 10 -s 1020440166 <br/>
 Time: 5.84986 Gflops: 0.00547021 -q 0 -b 200 -p 0 -m 4000 -k 4000 -t 1 -N 1 -i 10 -s 1020440166 <br/>
@@ -58,7 +59,7 @@ Time: 22.4162 Gflops: 0.00571015 -q 0 -b 200 -p 1 -m 8000 -k 8000 -t 1 -N 1 -i 1
 Time: 22.5455 Gflops: 0.00567742 -q 0 -b 200 -p 2 -m 8000 -k 8000 -t 1 -N 1 -i 10 -s 1020440166 <br/>
 Time: 2.31832 Gflops: 0.0552125 -q 0 -b 200 -p 3 -m 8000 -k 8000 -t 1 -N 1 -i 10 -s 1020440166 <br/>
 
-##  Vary GrainSize from defaut 64 to 128 or 32 !  4000x4000 100bits OMP_NUM_THREADS=32
+##  Vary GrainSize from 16 to 256 for 4000x4000 and 100bits with OMP_NUM_THREADS=32
 
 BS=16 <br/>
 Time: 0.13392 Gflops: 0.238948 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 1 -N 1 -i 10 -s 1020440166 <br/>
@@ -71,9 +72,3 @@ Time: 0.281118 Gflops: 0.113831 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 1 -N 1 -i 10
 BS=256 <br/>
 Time: 0.450115 Gflops: 0.0710929 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 1 -N 1 -i 10 -s 1020440166 <br/>
 
-##  'N', "-n N", "number of numa blocks per dimension for the numa placement"
-
-Time: 0.132441 Gflops: 0.241618 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 1 -N 2 -i 10 -s 1020440166 <br/>
-Time: 0.137537 Gflops: 0.232665 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 1 -N 4 -i 10 -s 1020440166 <br/>
-Time: 0.149311 Gflops: 0.214318 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 1 -N 8 -i 10 -s 1020440166 <br/>
-Time: 0.131061 Gflops: 0.24416 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 1 -N 16 -i 10 -s 1020440166 <br/>
