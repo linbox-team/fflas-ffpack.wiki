@@ -55,9 +55,9 @@ Time: 0.952734 Gflops: 0.0335875 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -N 16 -i
 BS=256 <br/>
 Time: 1.56165 Gflops: 0.0204912 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -N 16 -i 3 -s 1020440166 -g 256 <br/>
 
-# Benchmark using KAAPI 4000x4000
+# Benchmark using KAAPI for OMP_NUM_THREADS=16
 
-##  OMP_NUM_THREADS=16
+##  4000x4000
 
 Time: 1.89803 Gflops: 0.0168596 -q 0 -b 100 -p 1 -m 4000 -k 4000 -t 16 -N 1 -i 10 -s 1020440166 -g 64 <br/>
 Time: 1.78987 Gflops: 0.0178784 -q 0 -b 100 -p 2 -m 4000 -k 4000 -t 16 -N 1 -i 10 -s 1020440166 -g 64 <br/>
@@ -66,5 +66,8 @@ Time: 3.38081 Gflops: 0.00946519 -q 0 -b 200 -p 1 -m 4000 -k 4000 -t 16 -N 1 -i 
 Time: 3.39292 Gflops: 0.00943141 -q 0 -b 200 -p 2 -m 4000 -k 4000 -t 16 -N 1 -i 10 -s 1020440166 -g 64 <br/>
 Time: 1.96796 Gflops: 0.0162605 -q 0 -b 200 -p 3 -m 4000 -k 4000 -t 16 -N 1 -i 10 -s 1020440166 -g 64 <br/>
 
+##  8000x8000
+
+Time: 7.70975 Gflops: 0.0166024 -q 0 -b 100 -p 1 -m 8000 -k 8000 -t 16 -N 1 -i 10 -s 1020440166 -g 64 <br/>
 
 
