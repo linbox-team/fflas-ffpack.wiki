@@ -1,4 +1,5 @@
 **Note**` p = (0 for sequential, 1 for <Recursive,Thread>, 2 for <Row,Thread>, 3 for <Row, Grain>)`
+# Benchmark using OpenMP
 ## OMP_NUM_THREADS=1
 Time: 7.58827 Gflops: 0.00421703 -q 0 -b 100 -p 0 -m 4000 -k 4000 -t 1 -N 1 -i 10 -s 1020440166 -g 64 <br/>
 Time: 13.7061 Gflops: 0.00233473 -q 0 -b 200 -p 0 -m 4000 -k 4000 -t 1 -N 1 -i 10 -s 1020440166 -g 64 <br/>
