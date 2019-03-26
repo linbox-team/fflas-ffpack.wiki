@@ -42,7 +42,7 @@ Time: 10.6427 Gflops: 0.012027 -q 0 -b 200 -p 1 -m 8000 -k 8000 -t 16 -N 1 -i 10
 Time: 12.0617 Gflops: 0.0106121 -q 0 -b 200 -p 2 -m 8000 -k 8000 -t 16 -N 1 -i 10 -s 1020440166 -g 64 <br/>
 Time: 8.41178 Gflops: 0.0152167 -q 0 -b 200 -p 3 -m 8000 -k 8000 -t 16 -N 1 -i 10 -s 1020440166 -g 64 <br/>
 
-##  Vary GrainSize from 16 to 256 for 4000x4000 and 100bits with OMP_NUM_THREADS=32
+##  Vary GrainSize from 16 to 256 for 4000x4000 and 100 bits with OMP_NUM_THREADS=16
 
 BS=16 <br/>
 Time: 0.510995 Gflops: 0.062623 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -N 16 -i 3 -s 1020440166 -g 16 <br/>
