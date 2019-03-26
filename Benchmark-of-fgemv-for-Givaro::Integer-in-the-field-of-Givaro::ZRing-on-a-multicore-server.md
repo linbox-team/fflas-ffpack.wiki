@@ -45,15 +45,15 @@ Time: 8.41178 Gflops: 0.0152167 -q 0 -b 200 -p 3 -m 8000 -k 8000 -t 16 -i 10 -s 
 
 ##  Vary GrainSize from 16 to 256 for 4000x4000 and 100 bits with OMP_NUM_THREADS=16
 
-GrainSize=16 <br/>
+###  GrainSize=16
 Time: 0.510995 Gflops: 0.062623 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 16 <br/>
-GrainSize=32 <br/>
+###  GrainSize=32
 Time: 0.522177 Gflops: 0.0612819 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 32 <br/>
-GrainSize=64 <br/>
+###  GrainSize=64
 Time: 0.654195 Gflops: 0.0489151 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 64 <br/>
-GrainSize=128 <br/>
+###  GrainSize=128
 Time: 0.952734 Gflops: 0.0335875 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 128 <br/>
-GrainSize=256 <br/>
+###  GrainSize=256
 Time: 1.56165 Gflops: 0.0204912 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 256 <br/>
 
 # Benchmark using KAAPI
@@ -88,14 +88,14 @@ Time: 10.8692 Gflops: 0.0117764 -q 0 -b 200 -p 3 -m 8000 -k 8000 -t 16 -i 10 -s 
 
 ##  Vary GrainSize from 16 to 256 for 4000x4000 and 100 bits with OMP_NUM_THREADS=16
 
-GrainSize=16 <br/>
+###  GrainSize=16
 Time: 0.865666 Gflops: 0.0369658 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 16 <br/>
-GrainSize=32 <br/>
+###  GrainSize=32
 Time: 0.739671 Gflops: 0.0432625 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 32 <br/>
-GrainSize=64 <br/>
+###  GrainSize=64
 Time: 0.819725 Gflops: 0.0390375 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 64 <br/>
-GrainSize=128 <br/>
+###  GrainSize=128
 Time: 1.22491 Gflops: 0.0261244 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 128 <br/>
-GrainSize=256 <br/>
+###  GrainSize=256
 Time: 1.94347 Gflops: 0.0164654 -q 0 -b 100 -p 3 -m 4000 -k 4000 -t 16 -i 3 -s 1020440166 -g 256 <br/>
 
