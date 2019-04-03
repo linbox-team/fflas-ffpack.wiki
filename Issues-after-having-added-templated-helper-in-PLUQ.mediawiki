@@ -5,6 +5,18 @@ test-echelon.C:441:107:   required from here
                                             ^
 ../fflas-ffpack/ffpack/ffpack_ppluq.inl:151:47: error: cannot convert ‘FFPACK::rns_double_elt_ptr’ to ‘FFPACK::RNSIntegerMod<FFPACK::rns_double>::Element* {aka FFPACK::rns_double_elt*}’ in initialization
          typename Field::Element * A3 = A + M2*lda;
+
+ In file included from ../fflas-ffpack/fflas/fflas.h:70:0, 
+                  from ../fflas-ffpack/ffpack/ffpack.h:45, 
+                  from test-echelon.C:42:
+
+../fflas-ffpack/ffpack/ffpack_ppluq.inl:168:35: error: could not convert ‘A2’ from ‘FFPACK::RNSIntegerMod<FFPACK::rns_double>::Element* {aka FFPACK::rns_double_elt*}’ to ‘FFPACK::RNSIntegerMod<FFPACK::rns_double>::Element_ptr {aka FFPACK::rns_double_elt_ptr}’
+                          { papplyP( Fi, FFLAS::FflasLeft, FFLAS::FflasNoTrans, N-N2, 0, M2, A2, lda, P1); }
+                                   ^
+
+../fflas-ffpack/paladin/parallel.h:106:32: note: in definition of macro ‘SYNCH_GROUP’
+
+
 === test-pluq.C and test-ppluq.C do not link properly
 
 /tmp/cc1IlK6D.o: In function `void FFLAS::fassign<Givaro::Modular<double, double, void> >(Givaro::Modular<double, double, void> const&, unsigned long, Givaro::Modular<double, double, void>::ConstElement_ptr, unsigned long, Givaro::Modular<double, double, void>::Element_ptr, unsigned long)':
