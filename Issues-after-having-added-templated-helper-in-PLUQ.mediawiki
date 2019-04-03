@@ -18,28 +18,3 @@ test-echelon.C:441:107:   required from here
 ../fflas-ffpack/paladin/parallel.h:106:32: note: in definition of macro ‘SYNCH_GROUP’
 
 
-==== test-pluq.C and test-ppluq.C do not link properly ====
-
-/tmp/ccA7ZTnN.o: In function `void FFLAS::fassign<Givaro::Modular<double, double, void> >(Givaro::Modular<double, double, void> const&, unsigned long, Givaro::Modular<double, double, void>::ConstElement_ptr, unsigned long, Givaro::Modular<double, double, void>::Element_ptr, unsigned long)':
-
-/home/zhg/soft/fflas-ffpack/tests/../fflas-ffpack/fflas/fflas_fassign.inl:122: undefined reference to `cblas_dcopy'
-
-/home/zhg/soft/fflas-ffpack/tests/../fflas-ffpack/fflas/fflas_fassign.inl:122: undefined reference to `cblas_dcopy'
-
-/tmp/ccA7ZTnN.o: In function `FFPACK::rns_double::convert(unsigned long, unsigned long, Givaro::Integer, Givaro::Integer*, unsigned long, double const*, unsigned long, bool) const':
-
-/home/zhg/soft/fflas-ffpack/tests/../fflas-ffpack/field/rns-double.inl:245: undefined reference to `cblas_dgemm'
-
-/home/zhg/soft/fflas-ffpack/tests/../fflas-ffpack/field/rns-double.inl:252: undefined reference to `cblas_dgemm'
-
-/tmp/ccA7ZTnN.o: In function `FFPACK::rns_double::init(unsigned long, unsigned long, double*, unsigned long, Givaro::Integer const*, unsigned long, unsigned long, bool) const':
-
-/home/zhg/soft/fflas-ffpack/tests/../fflas-ffpack/field/rns-double.inl:106: undefined reference to `cblas_dgemm'
-
-/home/zhg/soft/fflas-ffpack/tests/../fflas-ffpack/field/rns-double.inl:117: undefined reference to `cblas_dgemm'
-
-/tmp/ccA7ZTnN.o: In function `void FFLAS::fassign<Givaro::Modular<double, double, void> >(Givaro::Modular<double, double, void> const&, unsigned long, Givaro::Modular<double, double, void>::ConstElement_ptr, unsigned long, Givaro::Modular<double, double, void>::Element_ptr, unsigned long)':
-
-/home/zhg/soft/fflas-ffpack/tests/../fflas-ffpack/fflas/fflas_fassign.inl:122: undefined reference to `cblas_dcopy'
-
-/home/zhg/soft/fflas-ffpack/tests/../fflas-ffpack/fflas/fflas_fassign.inl:122: undefined reference to `cblas_dcopy'
