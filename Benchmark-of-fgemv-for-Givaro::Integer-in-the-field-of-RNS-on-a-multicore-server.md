@@ -48,13 +48,19 @@
 
 ##  Vary GrainSize from 1 to 16 for 4000x4000 and 100 bits with OMP_NUM_THREADS=32
 
-|Time |  method |   GrainSize | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
+|Time |  method |  GrainSize | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
 |---------|------|------|-------|-------|-------|
-|  | 1 |   1   | 4000 | 4000 | 3 |   1020440166 |
-|  | 1 |   2   | 4000 | 4000 | 3 |   1020440166 |
-|  | 1 |   4   | 4000 | 4000 | 3 |   1020440166 |
-|  | 1 |   8   | 4000 | 4000 | 3 |   1020440166 |
-|  | 1 |   16   | 4000 | 4000 | 3 |   1020440166 |
+| 3.19765 | 1 |   1   | 4000 | 4000 | 3 |   1020440166 |
+| 3.26177 | 1 |   2   | 4000 | 4000 | 3 |   1020440166 |
+| 3.48182 | 1 |   4   | 4000 | 4000 | 3 |   1020440166 |
+| 4.40066 | 1 |   8   | 4000 | 4000 | 3 |   1020440166 |
+| 4.48131 | 1 |   16   | 4000 | 4000 | 3 |   1020440166 |
 
-
+|Time |  method |  GrainSize | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
+|---------|------|------|-------|-------|-------|
+| 3.23092 | 3 |   1   | 4000 | 4000 | 3 |   1020440166 |
+| 3.30737 | 3 |   2   | 4000 | 4000 | 3 |   1020440166 |
+| 3.482 | 3 |   4   | 4000 | 4000 | 3 |   1020440166 |
+| 4.4899 | 3 |   8   | 4000 | 4000 | 3 |   1020440166 |
+| 4.35347 | 3 |   16   | 4000 | 4000 | 3 |   1020440166 |
 
