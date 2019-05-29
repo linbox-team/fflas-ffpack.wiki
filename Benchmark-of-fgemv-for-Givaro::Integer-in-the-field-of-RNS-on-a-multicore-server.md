@@ -1,6 +1,12 @@
-**Note**` p = (0 for sequential, 1 for <Recursive,Thread>, 2 for <Row,Thread>, 3 for <Row, Grain>)`
+**Note**` p = (0 for sequential, 1 for <RNSModulus, grain>, 2 for <RNSModulus, threads>, 3 for ParSeqHelper::Compose<ParSeqHelper::Parallel<FFLAS::CuttingStrategy::RNSModulus, grain>, ParSeqHelper::Parallel<rec, StrategyParameter::TwoDAdaptive>>)`
+
 # Benchmark using OpenMP
 ## OMP_NUM_THREADS=1
+|Time |  b(nbBits)| method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
+|---------|------|------|-------|-------|-------|-------|
+| 4.33574 | 100   |  0   | 4000 | 4000 | 3 |   1020440166 |
+| 17.4741  | 100   |  0   | 8000 | 8000 | 3 |   1020440166 |
+
 
 Time: 4.71389 Gflops: 0.00678845 -q 0 -b 100 -p 0 -m 4000 -k 4000 -t 1 -N 1 -i 10 -s 1020440166 -g 64  <br/>
 Time: 8.42978 Gflops: 0.00379607 -q 0 -b 200 -p 0 -m 4000 -k 4000 -t 1 -N 1 -i 10 -s 1020440166 -g 64  <br/>
