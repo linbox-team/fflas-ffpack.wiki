@@ -38,7 +38,7 @@ FGEMM_MP: from RNS: 627ms   <br/>
 |---------|------|------|-------|-------|-------|
 |  3.3133  |   1   | 4000 | 4000 | 3 |   1526855394 |
 |  3.53367  |   2   | 4000 | 4000 | 3 |   1526855394 |
-|  3.53367  |   2   | 4000 | 4000 | 3 |   1526855394 |
+|  3.34736  |   3   | 4000 | 4000 | 3 |   1526855394 |
 
 FGEMM_MP: nb prime: 12  <br/>
 FGEMM_MP:     init: 1164ms  <br/>
@@ -51,3 +51,13 @@ FGEMM_MP: from RNS: 113ms  <br/>
 <br/>
 <br/>
 
+FGEMM_MP: nb prime: 12  <br/>
+FGEMM_MP:     init: 1175ms  <br/>
+FGEMM_MP:   to RNS: 2056ms  <br/>
+==========================================  <br/>
+Pointwise fgemm : 0.532401 (12) moduli   <br/>
+==========================================  <br/>
+FGEMM_MP:  RNS Mul: 532ms  <br/>
+FGEMM_MP: from RNS: 80ms  <br/>
+<br/>
+<br/>
