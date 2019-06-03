@@ -40,8 +40,7 @@ FGEMM_MP: from RNS: 627ms   <br/>
 |  3.53367  |   2   | 4000 | 4000 | 3 |   1526855394 |
 |  3.34736  |   3   | 4000 | 4000 | 3 |   1526855394 |
 
-<br/>
-<br/>
+
 ###  Method 1
 
 FGEMM_MP: nb prime: 12  <br/>
@@ -86,8 +85,7 @@ FGEMM_MP: from RNS: 81ms  <br/>
 |  27.2788   |   2   | 4000 | 4000 | 3 |   1526855394 |
 |  3.34736  |   3   | 4000 | 4000 | 3 |   1526855394 |
 
-<br/>
-<br/>
+
 ###  Method 1
 
 FGEMM_MP: nb prime: 109  <br/>
@@ -100,6 +98,7 @@ FGEMM_MP:  RNS Mul: 4093ms  <br/>
 FGEMM_MP: from RNS: 682ms  <br/>
 <br/>
 <br/>
+
 ###  Method 2
 
 FGEMM_MP: nb prime: 109  <br/>
