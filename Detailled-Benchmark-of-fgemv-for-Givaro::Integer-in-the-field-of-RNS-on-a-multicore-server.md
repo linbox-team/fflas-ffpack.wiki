@@ -129,6 +129,56 @@ FGEMM_MP: from RNS: 715ms  <br/>
 
 
 ## OMP_NUM_THREADS=16
+###  100 bits
+|Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
+|---------|------|------|-------|-------|-------|
+|  3.12621   |   1   | 4000 | 4000 | 3 |   1526855394 |
+|  3.22379   |   2   | 4000 | 4000 | 3 |   1526855394 |
+|  3.27937  |   3   | 4000 | 4000 | 3 |   1526855394 |
+
+
+###  Method 1
+
+FGEMM_MP: nb prime: 12  <br/>
+FGEMM_MP:     init: 1135ms  <br/>
+FGEMM_MP:   to RNS: 1575ms  <br/>
+==========================================  <br/>
+Pointwise fgemm : 0.42829 (12) moduli   <br/>
+==========================================  <br/>
+FGEMM_MP:  RNS Mul: 428ms  <br/>
+FGEMM_MP: from RNS: 87ms  <br/>
+<br/>
+<br/>
+
+###  Method 2
+
+FGEMM_MP: nb prime: 12  <br/>
+FGEMM_MP:     init: 1175ms  <br/>
+FGEMM_MP:   to RNS: 1649ms  <br/>
+==========================================  <br/>
+Pointwise fgemm : 0.398379 (12) moduli   <br/>
+==========================================  <br/>
+FGEMM_MP:  RNS Mul: 398ms  <br/>
+FGEMM_MP: from RNS: 86ms  <br/>
+<br/>
+<br/>
+
+###  Method 3
+
+FGEMM_MP: nb prime: 12  <br/>
+FGEMM_MP:     init: 1177ms  <br/>
+FGEMM_MP:   to RNS: 1626ms  <br/>
+==========================================  <br/>
+Pointwise fgemm : 0.41382 (12) moduli   <br/>
+==========================================  <br/>
+FGEMM_MP:  RNS Mul: 414ms  <br/>
+FGEMM_MP: from RNS: 90ms  <br/>
+<br/>
+<br/>
+
+
+
+## OMP_NUM_THREADS=16
 ###  1000 bits
 |Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
 |---------|------|------|-------|-------|-------|
@@ -175,3 +225,4 @@ FGEMM_MP:  RNS Mul: 3154ms  <br/>
 FGEMM_MP: from RNS: 741ms  <br/>
 <br/>
 <br/>
+
