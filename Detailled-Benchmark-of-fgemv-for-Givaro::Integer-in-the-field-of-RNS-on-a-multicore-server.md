@@ -43,6 +43,7 @@ FGEMM_MP: from RNS: 627ms   <br/>
 <br/>
 <br/>
 ###  Method 1
+
 FGEMM_MP: nb prime: 12  <br/>
 FGEMM_MP:     init: 1164ms  <br/>
 FGEMM_MP:   to RNS: 1574ms  <br/>
@@ -54,6 +55,7 @@ FGEMM_MP: from RNS: 113ms  <br/>
 <br/>
 <br/>
 ###  Method 2
+
 FGEMM_MP: nb prime: 12  <br/>
 FGEMM_MP:     init: 1175ms  <br/>
 FGEMM_MP:   to RNS: 2056ms  <br/>
@@ -65,6 +67,7 @@ FGEMM_MP: from RNS: 80ms  <br/>
 <br/>
 <br/>
 ###  Method 3
+
 FGEMM_MP: nb prime: 12  <br/>
 FGEMM_MP:     init: 1133ms  <br/>
 FGEMM_MP:   to RNS: 1584ms  <br/>
@@ -86,6 +89,7 @@ FGEMM_MP: from RNS: 81ms  <br/>
 <br/>
 <br/>
 ###  Method 1
+
 FGEMM_MP: nb prime: 109  <br/>
 FGEMM_MP:     init: 4508ms  <br/>
 FGEMM_MP:   to RNS: 17709ms  <br/>
@@ -97,6 +101,7 @@ FGEMM_MP: from RNS: 682ms  <br/>
 <br/>
 <br/>
 ###  Method 2
+
 FGEMM_MP: nb prime: 109  <br/>
 FGEMM_MP:     init: 4810ms  <br/>
 FGEMM_MP:   to RNS: 18192ms  <br/>
