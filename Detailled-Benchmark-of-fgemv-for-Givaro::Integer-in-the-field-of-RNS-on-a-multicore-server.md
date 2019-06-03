@@ -8,14 +8,14 @@
 |  4.70943 |   0   | 4000 | 4000 | 3 |   1020440166 |
 | 18.9155 |   0   | 8000 | 8000 | 3 |   1020440166 |
 
-FGEMM_MP: nb prime: 12  <\b>
-FGEMM_MP:     init: 1091ms  <\b>
-FGEMM_MP:   to RNS: 2100ms  <\b>
-==========================================  <\b>
-Pointwise fgemm : 1.40045 (12) moduli  <\b>
-==========================================  <\b>
-FGEMM_MP:  RNS Mul: 1400ms  <\b>
-FGEMM_MP: from RNS: 69ms  <\b>
+FGEMM_MP: nb prime: 12  <\br>
+FGEMM_MP:     init: 1091ms  <\br>
+FGEMM_MP:   to RNS: 2100ms  <\br>
+==========================================  <\br>
+Pointwise fgemm : 1.40045 (12) moduli  <\br>
+==========================================  <\br>
+FGEMM_MP:  RNS Mul: 1400ms  <\br>
+FGEMM_MP: from RNS: 69ms  <\br>
 
 
 ###  1000 bits
