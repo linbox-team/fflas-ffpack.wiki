@@ -61,3 +61,14 @@ FGEMM_MP:  RNS Mul: 532ms  <br/>
 FGEMM_MP: from RNS: 80ms  <br/>
 <br/>
 <br/>
+
+FGEMM_MP: nb prime: 12  <br/>
+FGEMM_MP:     init: 1133ms  <br/>
+FGEMM_MP:   to RNS: 1584ms  <br/>
+==========================================  <br/>
+Pointwise fgemm : 0.532509 (12) moduli   <br/>
+==========================================  <br/>
+FGEMM_MP:  RNS Mul: 532ms  <br/>
+FGEMM_MP: from RNS: 81ms  <br/>
+<br/>
+<br/>
