@@ -1,9 +1,69 @@
 **Note**` p = (0 for sequential, 1 for <RNSModulus, grain>, 2 for <RNSModulus, threads>, 3 for ParSeqHelper::Compose<ParSeqHelper::Parallel<FFLAS::CuttingStrategy::RNSModulus, grain>, ParSeqHelper::Parallel<rec, StrategyParameter::TwoDAdaptive>>)`
 
 ```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
+bool check_MV(const Field                   & F,
+              const typename Field::Element_ptr  Cd, // c0
+              enum FFLAS_TRANSPOSE   & ta,
+              const size_t                    m,
+              const size_t                    k,
+              const typename Field::Element & alpha,
+              const typename Field::Element_ptr  A, size_t lda,
+              const typename Field::Element_ptr  X, size_t incX,
+              const typename Field::Element & beta,
+              const typename Field::Element_ptr Y, size_t incY)
+{
+    bool wrong = false;
+    typename Field::Element_ptr D;
+    if (ta == FflasNoTrans){
+        D = fflas_new(F,m);
+        fassign (F, m, Cd, 1, D, 1);
+        for (size_t i=0; i<m; i++){
+            F.mulin (D[i], beta);
+            typename Field::Element tmp;
+            F.init(tmp);
+            for (size_t j=0; j<k; j++){
+                F.axpyin (tmp, A[i*lda+j], X[j*incX]);
+            }
+            F.axpyin(D[i],alpha,tmp);
+        }
+        wrong = !fequal(F, m, D, 1, Y, incY);
+    } else {
+        D = fflas_new(F,k);
+        fassign (F, k, Cd, 1, D, 1);
+        for (size_t i=0; i<k; i++){
+            F.mulin (D[i], beta);
+            typename Field::Element tmp;
+            F.init(tmp);
+            for (size_t j=0; j<m; j++){
+                F.axpyin (tmp, A[i+j*lda], X[j*incX]);
+            }
+            F.axpyin(D[i],alpha,tmp);
+        }
+        wrong = !fequal(F, k, D, 1, Y, incY);
+    }
+    size_t Ydim = (ta==FflasNoTrans)? m : k;
+    if ( wrong ){
+        size_t canprint = 20 ;
+        std::cerr<<"FAIL"<<std::endl;
+        std::cerr << "alpha   :" << alpha<<", beta   : " << beta << std::endl;
+        std::cerr << "m   :" << m   << ", k   : " << k << std::endl;
+        std::cerr << "ldA :" << lda << ", incX : " << incX << ", incY : " << incY << std::endl;
+        for (size_t i=0; i<Ydim && canprint; ++i){
+            if (!F.areEqual( Y[i*incY], D[i] ) ) {
+                std::cerr<<"Error Y["<<i<<"]="<<Y[i*incY]<<" D["<<i<<"]="<<D[i]<<std::endl;
+                canprint--;
+            }
+        }
+        if (Ydim<80) {
+            for (size_t i=0; i<Ydim ; ++i){
+                if (!F.areEqual( Y[i*incY], D[i] ) )
+                    std::cout << 'X' ;
+                else
+                    std::cout << '.' ;
+            }
+            std::cout << std::endl;
+        }
+}
 ```
 
 
