@@ -70,6 +70,7 @@ Pointwise fgemm : 0.748757 (12) moduli     <br/>
 FGEMM_MP:  RNS Mul: 748ms    <br/>
 FGEMM_MP: from RNS: 4ms    <br/>
 
+# Benchmark using OpenMP
 ## OMP_NUM_THREADS=4
 ###  100 bits
 |Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
