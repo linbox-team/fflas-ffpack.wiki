@@ -8,7 +8,7 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-Some green text `#f03c15`<br>
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Some green text <br>
 
 <html>
 <head>
