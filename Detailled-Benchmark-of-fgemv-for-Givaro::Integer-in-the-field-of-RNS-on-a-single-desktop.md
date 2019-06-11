@@ -8,13 +8,12 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-```CSS
-.text-yellow { color: #F5DB2E !important; }
-```
+
 <html>
 <head>
 </head>
 <body>
+.text-yellow { color: #F5DB2E !important; }
 -------------------------------<br>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms<br>
 Thread(0) InfNorm: compute bound on the output: 632ms<br>
