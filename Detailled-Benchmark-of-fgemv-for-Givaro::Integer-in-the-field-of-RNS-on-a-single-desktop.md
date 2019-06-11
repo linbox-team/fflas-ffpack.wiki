@@ -10,8 +10,8 @@
 
 
 ```html
+Some Markdown text with <span style="color:blue">some *blue* text</span>.
 -------------------------------
-<span style="color:red"> *some emphasized markdown text*</span>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
 Thread(0) InfNorm: compute bound on the output: 632ms
 Thread(0) InfNorm: compute bound on the output: 0ms
