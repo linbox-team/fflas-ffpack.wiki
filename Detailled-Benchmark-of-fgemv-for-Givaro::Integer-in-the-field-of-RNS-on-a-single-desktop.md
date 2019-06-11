@@ -8,7 +8,7 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-<span style="color:#FF0000"> This text will be red </span>
+ <span style="color:red">this text is red</span>
 
 ```TEXT
 -------------------------------
