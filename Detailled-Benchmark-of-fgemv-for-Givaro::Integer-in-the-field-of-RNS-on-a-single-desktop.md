@@ -8,13 +8,12 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-``html
-<span style="color:orange;">Word up</span>
-``
+
 <html>
 <head>
 </head>
 <body>
+<p style='color:red'>This is some red text.</p>
 -------------------------------<br>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms<br>
 Thread(0) InfNorm: compute bound on the output: 632ms<br>
