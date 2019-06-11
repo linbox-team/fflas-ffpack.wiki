@@ -10,14 +10,69 @@
 
 
 <html>
-<head>
-<title>Page Title</title>
-</head>
 <body>
-
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-Ici du text
+-------------------------------
+FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
+Thread(0) InfNorm: compute bound on the output: 632ms
+Thread(0) InfNorm: compute bound on the output: 0ms
+-------------------------------
+FGEMM_MP: compute bound on the output 632ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+FGEMM_MP: allocate data for RNS representation: 0ms
+-------------------------------
+FGEMM_MP: nb prime: 12
+FGEMM_MP:     init: 633ms
+-------------------------------
+rns_double::init  FOR1D loop: 203ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 436ms
+-------------------------------
+rns_double::init: 184ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+FGEMM_MP:   to RNS: 825ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+FGEMM_MP: compute alpha and beta in RNS: 0ms
+==========================================
+Pointwise fgemm : 0.732784 (12) moduli 
+==========================================
+FGEMM_MP:  RNS Mul: 732ms
+FGEMM_MP: from RNS: 4ms
+-------------------------------
 </body>
 </html>
 
