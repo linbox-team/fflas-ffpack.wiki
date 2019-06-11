@@ -1,7 +1,7 @@
 **Note**` p = (0 for sequential, 1 for <RNSModulus, grain>, 2 for <RNSModulus, threads>, 3 for ParSeqHelper::Compose<ParSeqHelper::Parallel<FFLAS::CuttingStrategy::RNSModulus, grain>, ParSeqHelper::Parallel<rec, StrategyParameter::TwoDAdaptive>>)`
 
 
-# Benchmark using OpenMP{: .gitlab-purple}
+# Benchmark using OpenMP
 ## OMP_NUM_THREADS=1
 ###  100 bits
 |Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
@@ -10,7 +10,7 @@
 
 this text is red 
 
-```TEXT
+```html
 -------------------------------
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
 Thread(0) InfNorm: compute bound on the output: 632ms
