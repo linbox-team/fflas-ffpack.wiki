@@ -287,3 +287,33 @@ FGEMM_MP: from RNS: 4ms
 
 ```
 
+###  The extraction of code segment for the rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T  in the file fflas_bounds.inl
+
+```C++
+    inline Givaro::Integer
+    InfNorm (const size_t M, const size_t N, const Givaro::Integer* A, const size_t lda){
+        Givaro::Integer max = 0;
+        size_t log=0;
+#ifdef PROFILE_FGEMM_MP
+        Timer chrono;
+        chrono.start();
+#endif
+
+        for (size_t i=0; i<M; ++i)
+            for (size_t j=0; j<N; ++j){
+                const Givaro::Integer & x(A[i*lda+j]);
+                if ((x.bitsize() >= log) && (abs(x) > max)){
+                    max = abs(x);
+                    // 					max = x;
+                    log = x.bitsize();
+                }
+
+            }
+
+#ifdef PROFILE_FGEMM_MP
+        chrono.stop();
+        std::cout<<"Thread("<<omp_get_thread_num()<<") InfNorm: compute bound on the output: "<<uint64_t(chrono.realtime()*1000)<<"ms"<<std::endl;
+#endif
+        return max;
+    }
+```
