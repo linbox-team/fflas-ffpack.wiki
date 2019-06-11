@@ -78,7 +78,7 @@ FGEMM_MP: from RNS: 4ms    <br/>
 |  2.05828  |   1   | 4000 | 4000 | 3 | -303297624 |
 
 
-
+-------------------------------    <br/>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms    <br/>
 Thread(1) InfNorm: compute bound on the output: 700ms    <br/>
 Thread(1) InfNorm: compute bound on the output: 0ms    <br/>
