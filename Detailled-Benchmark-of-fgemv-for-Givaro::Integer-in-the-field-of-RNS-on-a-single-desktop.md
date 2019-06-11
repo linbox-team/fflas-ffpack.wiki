@@ -8,7 +8,7 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-!(https://placehold.it/400x90/ff0000/000000?text=IMPORTANT!)<p style='color:red'>This is some red text.</p>
+![](https://placehold.it/400x90/ff0000/000000?text=IMPORTANT!)
 
 
 <html>
