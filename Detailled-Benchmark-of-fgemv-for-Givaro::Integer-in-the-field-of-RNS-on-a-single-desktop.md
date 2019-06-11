@@ -8,8 +8,9 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Some green text <br>
-
+``html
+<span style="color:orange;">Word up</span>
+``
 <html>
 <head>
 </head>
