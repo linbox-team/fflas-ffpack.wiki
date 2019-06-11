@@ -10,7 +10,7 @@
 
 
 ```html
- <font color="red">This is some text!</font> 
+<p><font color="red">This is some text!</font></p>
 -------------------------------
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
 Thread(0) InfNorm: compute bound on the output: 632ms
