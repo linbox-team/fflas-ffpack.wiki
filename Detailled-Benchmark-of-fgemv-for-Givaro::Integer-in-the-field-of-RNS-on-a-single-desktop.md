@@ -13,7 +13,7 @@
 <head>
 </head>
 <body>
-<span style="color: green"> Some green text </span><br>
+Some green text `#f03c15`<br>
 -------------------------------<br>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms<br>
 Thread(0) InfNorm: compute bound on the output: 632ms<br>
