@@ -8,9 +8,8 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-<html>
-<p style='color:red'>This is some red text.</p>
-</html>
+!(https://placehold.it/400x90/ff0000/000000?text=IMPORTANT!)<p style='color:red'>This is some red text.</p>
+
 
 <html>
 <head>
