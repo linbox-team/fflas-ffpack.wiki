@@ -13,6 +13,7 @@
 <head>
 </head>
 <body>
+ <font color="red">This is some text!</font>  <br>
 -------------------------------<br>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms<br>
 Thread(0) InfNorm: compute bound on the output: 632ms<br>
