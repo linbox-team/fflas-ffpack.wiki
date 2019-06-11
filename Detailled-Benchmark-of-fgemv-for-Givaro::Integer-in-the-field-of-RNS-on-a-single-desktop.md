@@ -1,14 +1,14 @@
 **Note**` p = (0 for sequential, 1 for <RNSModulus, grain>, 2 for <RNSModulus, threads>, 3 for ParSeqHelper::Compose<ParSeqHelper::Parallel<FFLAS::CuttingStrategy::RNSModulus, grain>, ParSeqHelper::Parallel<rec, StrategyParameter::TwoDAdaptive>>)`
 
 
-# Benchmark using OpenMP
+# Benchmark using OpenMP{: .gitlab-purple}
 ## OMP_NUM_THREADS=1
 ###  100 bits
 |Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-this text is red {: .gitlab-purple}
+this text is red 
 
 ```TEXT
 -------------------------------
