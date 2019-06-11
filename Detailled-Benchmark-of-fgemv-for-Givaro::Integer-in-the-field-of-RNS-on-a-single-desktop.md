@@ -10,7 +10,7 @@
 
 
 ```html
-Some Markdown text with <span style="color:blue">some *blue* text</span>.
+ <font color="red">This is some text!</font> 
 -------------------------------
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
 Thread(0) InfNorm: compute bound on the output: 632ms
