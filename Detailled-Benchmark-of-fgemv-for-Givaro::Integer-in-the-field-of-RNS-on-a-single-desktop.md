@@ -8,12 +8,12 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
+Some green text `#f03c15`<br>
 
 <html>
 <head>
 </head>
 <body>
-Some green text `#f03c15`<br>
 -------------------------------<br>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms<br>
 Thread(0) InfNorm: compute bound on the output: 632ms<br>
