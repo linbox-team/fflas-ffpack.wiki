@@ -8,10 +8,10 @@
 |---------|------|------|-------|-------|-------|
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
-this text is red 
 
 ```html
 -------------------------------
+<span style="color:red"> *some emphasized markdown text*</span>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
 Thread(0) InfNorm: compute bound on the output: 632ms
 Thread(0) InfNorm: compute bound on the output: 0ms
