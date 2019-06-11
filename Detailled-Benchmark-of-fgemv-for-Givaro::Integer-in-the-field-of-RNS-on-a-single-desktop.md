@@ -9,8 +9,11 @@
 |  2.21434  |   0   | 4000 | 4000 | 3 | -303297624 |
 
 
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
 ```html
-<p><font color="red">This is some text!</font></p>
 -------------------------------
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
 Thread(0) InfNorm: compute bound on the output: 632ms
