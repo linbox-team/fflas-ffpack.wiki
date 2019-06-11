@@ -14,7 +14,8 @@ FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
 Thread(0) InfNorm: compute bound on the output: 632ms
 Thread(0) InfNorm: compute bound on the output: 0ms
 -------------------------------
-<span style="color:red">*FGEMM_MP: compute bound on the output 632ms*</span>.
+<span style="color:#FF0000"> This text will be red </span>
+FGEMM_MP: compute bound on the output 632ms
 -------------------------------
 rns_double::init  FOR1D loop: 0ms
 -------------------------------
