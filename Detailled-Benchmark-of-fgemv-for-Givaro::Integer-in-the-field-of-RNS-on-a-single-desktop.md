@@ -146,7 +146,7 @@ FGEMM_MP: from RNS: 4ms
 -------------------------------
 ```
 
-### The extraction of code segment for the rns_double::init  FOR1D loop in the file rns-double.inl
+### The extraction of code segment for the rns_double::init  FOR1D loop in the file [rns-double.inl](https://github.com/linbox-team/fflas-ffpack/blob/parallel-rns-fgemv/fflas-ffpack/field/rns-double.inl)
 ```C++
     inline void rns_double::init(size_t m, size_t n, double* Arns, size_t rda, const integer* A, size_t lda, size_t k, bool RNS_MAJOR) const
     {
@@ -287,7 +287,7 @@ FGEMM_MP: from RNS: 4ms
 
 ```
 
-###  The extraction of code segment for the rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T  in the file fflas_bounds.inl
+###  The extraction of code segment for the rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T  in the file [fflas_bounds.inl](https://github.com/linbox-team/fflas-ffpack/blob/parallel-rns-fgemv/fflas-ffpack/fflas/fflas_bounds.inl)
 
 ```C++
     inline Givaro::Integer
