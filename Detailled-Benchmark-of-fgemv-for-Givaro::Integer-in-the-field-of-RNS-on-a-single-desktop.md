@@ -70,14 +70,13 @@ Pointwise fgemm : 0.748757 (12) moduli     <br/>
 FGEMM_MP:  RNS Mul: 748ms    <br/>
 FGEMM_MP: from RNS: 4ms    <br/>
 
-
 ## OMP_NUM_THREADS=4
 ###  100 bits
 |Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
 |---------|------|------|-------|-------|-------|
 |  2.05828  |   1   | 4000 | 4000 | 3 | -303297624 |
-  <br/>
 
+-------------------------------    <br/>
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms    <br/>
 Thread(1) InfNorm: compute bound on the output: 700ms    <br/>
 Thread(1) InfNorm: compute bound on the output: 0ms    <br/>
