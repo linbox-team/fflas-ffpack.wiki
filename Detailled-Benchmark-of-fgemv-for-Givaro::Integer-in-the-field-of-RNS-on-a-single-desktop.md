@@ -77,6 +77,7 @@ FGEMM_MP: from RNS: 4ms    <br/>
 |---------|------|------|-------|-------|-------|
 |  2.05828  |   1   | 4000 | 4000 | 3 | -303297624 |
 
+```text
 FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms    <br/>
 Thread(1) InfNorm: compute bound on the output: 700ms    <br/>
 Thread(1) InfNorm: compute bound on the output: 0ms    <br/>
@@ -132,12 +133,12 @@ rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms 
 rns_double::init: 0ms    <br/>
 -------------------------------    <br/>
 FGEMM_MP: compute alpha and beta in RNS: 0ms    <br/>
-==========================================    <br/>
-Pointwise fgemm : 0.731949 (12) moduli     <br/>
-==========================================    <br/>
+========================================== <br/>
+Pointwise fgemm : 0.731949 (12) moduli <br/>
+========================================== <br/>
 FGEMM_MP:  RNS Mul: 731ms    <br/>
 FGEMM_MP: from RNS: 4ms    <br/>
-
+```
 
 
 
