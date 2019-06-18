@@ -1,5 +1,150 @@
 **Note**` p = (0 for sequential, 1 for <RNSModulus, grain>, 2 for <RNSModulus, threads>, 3 for ParSeqHelper::Compose<ParSeqHelper::Parallel<FFLAS::CuttingStrategy::RNSModulus, grain>, ParSeqHelper::Parallel<rec, StrategyParameter::TwoDAdaptive>>)`
 
+# (Updated with Givaro::absCompare)Benchmark using OpenMP
+## OMP_NUM_THREADS=1
+###  100 bits
+|Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
+|---------|------|------|-------|-------|-------|
+|  1.94056  |   0   | 4000 | 4000 | 3 | -303297624 |
+
+```
+-------------------------------
+FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
+Thread(0) InfNorm: compute bound on the output: 77ms
+Thread(0) InfNorm: compute bound on the output: 0ms
+-------------------------------
+FGEMM_MP: compute bound on the output 77ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+FGEMM_MP: allocate data for RNS representation: 0ms
+-------------------------------
+FGEMM_MP: nb prime: 12
+FGEMM_MP:     init: 77ms
+-------------------------------
+rns_double::init  FOR1D loop: 287ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 597ms
+-------------------------------
+rns_double::init: 198ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+FGEMM_MP:   to RNS: 1082ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+FGEMM_MP: compute alpha and beta in RNS: 0ms
+==========================================
+Pointwise fgemm : 0.709293 (12) moduli 
+==========================================
+FGEMM_MP:  RNS Mul: 709ms
+FGEMM_MP: from RNS: 41ms
+-------------------------------
+```
+
+# (Updated with Givaro::absCompare)Benchmark using OpenMP
+## OMP_NUM_THREADS=4
+###  100 bits
+|Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | s(seed) | 
+|---------|------|------|-------|-------|-------|
+|  1.31869  |   1   | 4000 | 4000 | 3 | -303297624 |
+
+```
+-------------------------------
+FGEMM_MP: compute bit size of feasible prime for FFLAS 0ms
+Thread(2) InfNorm: compute bound on the output: 75ms
+Thread(2) InfNorm: compute bound on the output: 0ms
+-------------------------------
+FGEMM_MP: compute bound on the output 75ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+FGEMM_MP: allocate data for RNS representation: 0ms
+-------------------------------
+FGEMM_MP: nb prime: 12
+FGEMM_MP:     init: 76ms
+-------------------------------
+rns_double::init  FOR1D loop: 125ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 321ms
+-------------------------------
+rns_double::init: 195ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+FGEMM_MP:   to RNS: 643ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+rns_double::init  FOR1D loop: 0ms
+-------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 0ms
+-------------------------------
+rns_double::init: 0ms
+-------------------------------
+FGEMM_MP: compute alpha and beta in RNS: 0ms
+==========================================
+Pointwise fgemm : 0.71181 (12) moduli 
+==========================================
+FGEMM_MP:  RNS Mul: 711ms
+FGEMM_MP: from RNS: 43ms
+-------------------------------
+```
+
+
 
 # Benchmark using OpenMP
 ## OMP_NUM_THREADS=1
