@@ -5,7 +5,18 @@
 |Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) | 
 |---------|------|------|-------|-------|
 |  3.76299 |   0   | 4000 | 4000 | 3 |
-
+```
+FGEMM_MP: InfNorm compute bound on the output 166ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 658ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 1156ms
+--------------------------------------------
+rns_double::init  RNS freduce : 281ms
+==========================================
+Pointwise fgemm : 1.4144 (12) moduli 
+==========================================
+```
 ## OMP_NUM_THREADS=8 for 4000x4000 and 100 bits
 ###  Using Parallel<Block,Threads> for rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T 
 |Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) |  
@@ -53,7 +64,7 @@
 | 2.69702 |   3   | 4000 | 4000 | 3 |
 
 
-###  Detailed timming Using ParallelParallel<Recursive,TwoDAdaptive>for rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T 
+###  Detailed timming Using Parallel<Recursive,TwoDAdaptive> for rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T 
 ####  Method 1
 ```
 FGEMM_MP: InfNorm compute bound on the output 182ms
@@ -91,6 +102,47 @@ rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 379m
 rns_double::init  RNS freduce : 489ms
 ==========================================
 Pointwise fgemm : 0.47559 (12) moduli 
+==========================================
+```
+
+###  Detailed timming about further parallelized InfNorm() Using Parallel<Recursive,TwoDAdaptive> for rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T 
+####  Method 1
+```
+FGEMM_MP: InfNorm compute bound on the output 141ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 165ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 325ms
+--------------------------------------------
+rns_double::init  RNS freduce : 363ms
+==========================================
+Pointwise fgemm : 0.481474 (12) moduli 
+==========================================
+```
+####  Method 2
+```
+FGEMM_MP: InfNorm compute bound on the output 96ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 176ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 479ms
+--------------------------------------------
+rns_double::init  RNS freduce : 548ms
+==========================================
+Pointwise fgemm : 0.47297 (12) moduli 
+==========================================
+```
+####  Method 3
+```
+FGEMM_MP: InfNorm compute bound on the output 82ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 170ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 456ms
+--------------------------------------------
+rns_double::init  RNS freduce : 450ms
+==========================================
+Pointwise fgemm : 0.480714 (12) moduli 
 ==========================================
 ```
 
