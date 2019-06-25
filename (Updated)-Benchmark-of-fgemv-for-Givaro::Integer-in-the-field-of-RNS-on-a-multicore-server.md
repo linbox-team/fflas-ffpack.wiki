@@ -148,6 +148,6 @@ Pointwise fgemm : 0.480714 (12) moduli
 ###  Using ParallelParallel<Recursive,TwoDAdaptive> for rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T with further parallelized InfNorm()
 |Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) |  
 |---------|------|------|-------|-------|
-| 1.61592 |   1   | 4000 | 4000 | 3 |
-| 1.62869  |   2   | 4000 | 4000 | 3 |
-| 1.57014 |   3   | 4000 | 4000 | 3 |
+| 1.71206 |   1   | 4000 | 4000 | 10 |
+| 1.59091  |   2   | 4000 | 4000 | 10 |
+| 1.63789 |   3   | 4000 | 4000 | 10 |
