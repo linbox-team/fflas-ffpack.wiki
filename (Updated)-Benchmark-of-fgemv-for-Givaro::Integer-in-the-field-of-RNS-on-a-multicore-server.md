@@ -85,7 +85,6 @@ rns_double::init  RNS freduce : 287ms
 ==========================================
 Pointwise fgemm : 1.40894 (12) moduli 
 ==========================================
-Time: 2.5914 Gflops: 0.0123486 -q 131071 -b 100 -p 1 -m 4000 -k 4000 -t 8 -N 8 -i 3 -s -303297624 -g 1
 ```
 ####  Detailed timing for method 2
 ```
