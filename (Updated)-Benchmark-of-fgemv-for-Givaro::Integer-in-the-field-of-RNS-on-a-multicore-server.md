@@ -151,3 +151,64 @@ Pointwise fgemm : 0.480714 (12) moduli
 | 1.71206 |   1   | 4000 | 4000 | 10 |
 | 1.59091  |   2   | 4000 | 4000 | 10 |
 | 1.63789 |   3   | 4000 | 4000 | 10 |
+
+
+
+
+
+
+
+
+###  Detailed timming about further parallelized InfNorm() and further parallelized freduce Using Parallel<Recursive,TwoDAdaptive> for rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T 
+####  Method 1
+```
+FGEMM_MP: InfNorm compute bound on the output 112ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 162ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 406ms
+--------------------------------------------
+rns_double::init  RNS freduce : 296ms
+==========================================
+Pointwise fgemm : 0.452811 (12) moduli 
+==========================================
+```
+####  Method 2
+```
+FGEMM_MP: InfNorm compute bound on the output 118ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 163ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 430ms
+--------------------------------------------
+rns_double::init  RNS freduce : 432ms
+==========================================
+Pointwise fgemm : 0.457114 (12) moduli 
+==========================================
+```
+####  Method 3
+```
+FGEMM_MP: InfNorm compute bound on the output 84ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 139ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 382ms
+--------------------------------------------
+rns_double::init  RNS freduce : 306ms
+==========================================
+Pointwise fgemm : 0.466784 (12) moduli 
+==========================================
+```
+
+###  Using ParallelParallel<Recursive,TwoDAdaptive> for rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T with further parallelized InfNorm() and further parallelized freduce
+|Time |   method | m(dimension m of the matrix) | k(dimension k of the matrix) | i(number of repetitions) |  
+|---------|------|------|-------|-------|
+|  1.57949 |   1   | 4000 | 4000 | 10 |
+| 1.56238 |   2   | 4000 | 4000 | 10 |
+| 1.48942 |   3   | 4000 | 4000 | 10 |
+
+
+
+
+
+
