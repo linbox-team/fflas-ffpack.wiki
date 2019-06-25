@@ -51,3 +51,46 @@
 | 2.66199 |   1   | 4000 | 4000 | 3 |
 | 2.65415 |   2   | 4000 | 4000 | 3 |
 | 2.69702 |   3   | 4000 | 4000 | 3 |
+
+
+###  Detailed timming Using ParallelParallel<Recursive,TwoDAdaptive>for rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T 
+####  Method 1
+```
+FGEMM_MP: InfNorm compute bound on the output 182ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 128ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 434ms
+--------------------------------------------
+rns_double::init  RNS freduce : 484ms
+==========================================
+Pointwise fgemm : 0.487823 (12) moduli 
+==========================================
+```
+####  Method 2
+```
+FGEMM_MP: InfNorm compute bound on the output 213ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 151ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 423ms
+--------------------------------------------
+rns_double::init  RNS freduce : 333ms
+==========================================
+Pointwise fgemm : 0.423272 (12) moduli 
+==========================================
+```
+####  Method 3
+```
+FGEMM_MP: InfNorm compute bound on the output 197ms
+--------------------------------------------
+rns_double::init  FOR1D loop: 157ms
+--------------------------------------------
+rns_double::init  Arns = _crt_in x A_beta^T or Arns =  A_beta x _crt_in^T : 379ms
+--------------------------------------------
+rns_double::init  RNS freduce : 489ms
+==========================================
+Pointwise fgemm : 0.47559 (12) moduli 
+==========================================
+```
+
